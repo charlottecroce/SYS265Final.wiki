@@ -1,28 +1,17 @@
-Machines
+# Machines
 
-
-[[FW1]]
-
-[[Docker]]
-
-[[DHCP1]]
-
-[[DHCP2]]
-
-[[DC1]]
-
-[[DC2]]
-
-[[MGMT1]]
-
-[[MGMT2]]
-
-[[W1]]
-
-[[W2]]
-
-[[DFS1]]
-
-[[DFS2]]
-
-[[Util]]
+|Name|IP|OS|Description|
+|-|-|-|-|
+|[[FW1]]|||PFSense Firewall between SYS265-WAN and GROUP-LAN|
+|[[Docker]]|172.16.1.5|Ubuntu|Docker, Docker CMS|
+|[[DHCP1]]|172.16.1.10|RockyOS|Redundant DHCP|
+|[[DHCP2]]|172.16.1.11|RockyOS|Redundant DHCP|
+|[[DC1]]|172.16.1.12|Server 2019 Core|Redundant ADDS and DNS Services|
+|[[DC2]]|172.16.1.13|Server 2019 Core|Redundant ADDS and DNS Services|
+|[[MGMT1]]|172.16.1.14|Server 2019 GUI||
+|[[MGMT2]]|pick an IP outside DHCP range|Ubuntu|Ansible/Network Management|
+|[[W1]]|DHCP Client/Domain Joined .100-.150|Windows 10||
+|[[W2]]|DHCP Client/Domain Joined .100-.150|Windows 10||
+|[[DFS1]]||Server 2019 Core|Distributed File System that Stores Domain User Profiles & Desktop|
+|[[DFS2]]||Server 2019 Core|Distributed File System that Stores Domain User Profiles & Desktop|
+|[[Util]]|172.16.1.15|RockyOS|Domain Joined|
