@@ -1,4 +1,4 @@
-Operating System: Server 2019 GUI
+Operating System: Ubuntu
 
 IP Address: ?
 
