@@ -1,1 +1,4 @@
 [[Home]]
+
+[[Machines]]
+- [[FW1]]
