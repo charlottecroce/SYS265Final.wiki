@@ -1,7 +1,7 @@
 [[Home]]
 
 
-<details><summary>Machines</summary>
+<details><summary>[[Machines]]</summary>
 
 [[FW1]]
 
