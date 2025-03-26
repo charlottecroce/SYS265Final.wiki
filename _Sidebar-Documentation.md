@@ -2,10 +2,9 @@
 
 <details>
 <summary>[[Machines]]</summary>
+
 - [[FW1]]
-
 - [[Docker]]
-
 - [[DHCP1]]
 - [[DHCP2]]
 - [[DC1]]
