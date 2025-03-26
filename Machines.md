@@ -1,5 +1,3 @@
-# Machines
-
 |Name|IP|OS|Description|
 |-|-|-|-|
 |[[FW1]]|||PFSense Firewall between SYS265-WAN and GROUP-LAN|
