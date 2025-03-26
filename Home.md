@@ -10,7 +10,7 @@ Benjamin Tyler
 
 Charlotte Croce
 
-## Milestone overview
+## Milestones overview
 
 ### Milestone 1 
 
