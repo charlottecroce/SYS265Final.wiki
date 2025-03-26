@@ -2,7 +2,13 @@ Welcome to the SYS265Final wiki!
 
 Our team name is Dark Evil SYS265 Final and our WAN assignment is 10.0.17.25. 
 
+By,
 
+Aidan Smith
+
+Benjamin Tyler
+
+Charlotte Croce
 
 ***
 
@@ -12,17 +18,25 @@ Our team name is Dark Evil SYS265 Final and our WAN assignment is 10.0.17.25.
 
 [[Docker]]
 
-[[DHCP1 & 2]]
+[[DHCP1]]
 
-[[DC1 & 2]]
+[[DHCP2]]
+
+[[DC1]]
+
+[[DC2]]
 
 [[MGMT1]]
 
 [[MGMT2]]
 
-[[W1 & 2]]
+[[W1]]
 
-[[DFS1 & 2]]
+[[W2]]
+
+[[DFS1]]
+
+[[DFS2]]
 
 [[Util]]
 
@@ -30,13 +44,7 @@ Our team name is Dark Evil SYS265 Final and our WAN assignment is 10.0.17.25.
 
 
 
-By,
 
-Aidan Smith
-
-Benjamin Tyler
-
-Charlotte Croce
 
 ## Milestones overview
 
