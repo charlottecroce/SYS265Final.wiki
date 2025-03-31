@@ -1,6 +1,6 @@
 |Name|IP|OS|Description|
 |-|-|-|-|
-|[[FW1]]|WAN: 10.0.17.25     LAN gateway: 172.16.1.2||PFSense Firewall between SYS265-WAN and GROUP-LAN|
+|[[FW1]]|WAN: 10.0.17.25 gateway: 172.16.1.2||PFSense Firewall between SYS265-WAN and GROUP-LAN|
 |[[Docker]]|172.16.1.5|Ubuntu|Docker, Docker CMS|
 |[[DHCP1]]|172.16.1.10|RockyOS|Redundant DHCP|
 |[[DHCP2]]|172.16.1.11|RockyOS|Redundant DHCP|
