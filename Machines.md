@@ -10,6 +10,6 @@
 |[[MGMT2]]|pick an IP outside DHCP range|Ubuntu|Ansible/Network Management|
 |[[W1]]|DHCP Client/Domain Joined .100-.150|Windows 10||
 |[[W2]]|DHCP Client/Domain Joined .100-.150|Windows 10||
-|[[DFS1]]||Server 2019 Core|Distributed File System that Stores Domain User Profiles & Desktop|
-|[[DFS2]]||Server 2019 Core|Distributed File System that Stores Domain User Profiles & Desktop|
+|[[DFS1]]|172.16.1.50|Server 2019 Core|Distributed File System that Stores Domain User Profiles & Desktop|
+|[[DFS2]]|172.16.1.51|Server 2019 Core|Distributed File System that Stores Domain User Profiles & Desktop|
 |[[Util]]|172.16.1.15|RockyOS|Domain Joined|
