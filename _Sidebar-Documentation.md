@@ -1,5 +1,7 @@
 [[Home]]
 
+[[Milestones]]
+
 <details>
 <summary>[[Machines]]</summary>
 
