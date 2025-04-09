@@ -10,17 +10,15 @@ Notes:
 
 1. Install the DHCP Server Package
 
-Use the dnf package manager to install the DHCP server package:
+Use the dnf package manager to install the DHCP server 
 
-bash
-sudo dnf install dhcp-server -y
+`sudo dnf install dhcp-server -y`
 
 2. Configure the DHCP Server
 
 The main configuration file for the DHCP server is located at /etc/dhcp/dhcpd.conf. Edit this file to define your network settings:
 
-bash
-sudo nano /etc/dhcp/dhcpd.conf
+`sudo nano /etc/dhcp/dhcpd.conf`
 
 Add a configuration block similar to the following, adjusting the values to match your network setup:
 
@@ -41,22 +39,19 @@ Save and close the file.
 
 If firewalld is running, allow DHCP traffic (port 67/UDP):
 
-bash
-sudo firewall-cmd --add-service=dhcp --permanent
-sudo firewall-cmd --reload
+`sudo firewall-cmd --add-service=dhcp --permanent`
+`sudo firewall-cmd --reload`
 
 4. Start and Enable the DHCP Service
 
 Start the DHCP service and enable it to run at boot:
 
-bash
-sudo systemctl start dhcpd
-sudo systemctl enable dhcpd
+`sudo systemctl start dhcpd`
+`sudo systemctl enable dhcpd`
 
 Check the status of the service to ensure it is running:
 
-bash
-sudo systemctl status dhcpd
+`sudo systemctl status dhcpd`
 
 5. Test the DHCP Server
 
@@ -64,7 +59,6 @@ Connect a client device to your network and confirm it receives an IP address fr
 
 Optionally, check logs on the server to verify IP lease assignments:
 
-bash
-sudo tail -50 /var/log/messages | grep dhcpd
+`sudo tail -50 /var/log/messages | grep dhcpd`
 
 By following these steps, you will have a fully operational DHCP server on Rocky Linux, capable of dynamically assigning IP addresses to devices on your network
