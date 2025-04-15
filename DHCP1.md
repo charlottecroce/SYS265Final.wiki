@@ -6,7 +6,14 @@ Notes:
 * Redundant DHCP
 * Controlled by Ansible via SSH/RSA Keys
 
-## How to 
+Made the user deployer for Ansible. 
+
+## How to make the deployer user:
+
+![image](https://github.com/user-attachments/assets/60b83f3b-ed44-4799-b8f5-5886812dc2bd)
+
+
+## How to setup DHCP
 
 1. Install the DHCP Server Package
 
