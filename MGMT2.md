@@ -1,6 +1,6 @@
 Operating System: Ubuntu
 
-IP Address: ?
+IP Address: 172.16.1.20
 
 Notes: 
 * Ansible/Network Management
