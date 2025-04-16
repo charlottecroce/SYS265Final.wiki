@@ -12,6 +12,12 @@ Made the user deployer for Ansible.
 
 ![image](https://github.com/user-attachments/assets/60b83f3b-ed44-4799-b8f5-5886812dc2bd)
 
+## Networking 
+
+Use the command `nmtui` and get to this screen and make it look exactly like this:
+
+![image](https://github.com/user-attachments/assets/af4aba9e-3d0a-497a-9218-b131f41b9bf8)
+
 
 ## How to setup DHCP
 
