@@ -12,6 +12,13 @@ Made the user deployer for Ansible.
 
 ![image](https://github.com/user-attachments/assets/60b83f3b-ed44-4799-b8f5-5886812dc2bd)
 
+## Networking 
+
+![image](https://github.com/user-attachments/assets/c1ffbac6-efcc-4a95-9594-bb084a75c994)
+
+Use the command `nmtui` and get to this screen and make it look exactly like this:
+
+
 ## How to install DHCP
 
 1. Install the DHCP Server Package
