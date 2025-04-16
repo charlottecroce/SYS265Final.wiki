@@ -2,7 +2,7 @@ WAN: 10.0.17.25
 
 LAN gateway: 172.16.1.2
 
-# How to setup Pfsense
+## How to setup Pfsense
 
 1. Access the Pfsense server (fw01-SYS-255-01-firstname.lastname)
 2. Scroll down to VM Hardware and click edit. 
