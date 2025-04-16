@@ -15,7 +15,7 @@ LAN gateway: 172.16.1.2
 * Select 1 again to pick the WAN interface
 * Do not use DHCP for the WAN IPv4 address
 * You are using a 24 bit subnet mask, 255.255.255.0
-* Set the WAN to the upstream gateway, 10.0.17.2.
+* Set the WAN to the upstream gateway, 10.0.17.25.
 * Use the gateway as your IPv4 name server as well
 * We will not be using IPv6, respond no when asked about DHCP.
 * Press <ENTER> to bypass IPv6 configuration
@@ -23,7 +23,7 @@ LAN gateway: 172.16.1.2
 9. Select option 2 in the menu to set the other interfaces IP.
 * Select 2 to pick the LAN interface
 * We are not using DHCP
-* Your LAN IP Address is 10.0.5.2. 
+* Your LAN IP Address is 172.16.1.2. 
 * You are using a 24 bit subnet mask
 * You do not have an upstream LAN gateway (you are the gateway for the LAN).  Press <ENTER>
 * No DHCP
