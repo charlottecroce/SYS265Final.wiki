@@ -7,4 +7,8 @@ Notes:
 * Pick a free IP outside of the DHCP scope
 
 
+successful ansible windows pings:
+![image](https://github.com/user-attachments/assets/fd418e61-b1dc-44ae-b3ad-dc489b3c9e68)
+
+
 
