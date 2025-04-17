@@ -11,4 +11,4 @@ successful ansible windows pings:
 ![image](https://github.com/user-attachments/assets/fd418e61-b1dc-44ae-b3ad-dc489b3c9e68)
 
 
-
+![image](https://github.com/user-attachments/assets/558e223d-abaa-45ee-a2de-51c25a09b4fe)
