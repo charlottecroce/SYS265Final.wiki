@@ -18,3 +18,12 @@ How to:
 `realm join --user=[domain user account] [domain name]`
 
 `realm list`
+
+
+
+
+## Allow linux-admins group
+![image](https://github.com/user-attachments/assets/c3c8da06-08fc-4a33-8aa4-5c64c706326d)
+
+realm permit -g linux-admins@dark-evil.local
+
