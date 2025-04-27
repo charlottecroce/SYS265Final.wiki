@@ -10,7 +10,7 @@ Requirements Verification Traceability Matrix
 |7|Install docker and a wiki/application of your choice on docker. (NOT WORDPRESS!)||
 |8|Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another.|[6](https://drive.google.com/file/d/1kus22Y5z-n4f9XXC266FTw-n3uJ0JZTt/view?usp=drive_link)|
 |9|Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1.|[6](https://drive.google.com/file/d/1kus22Y5z-n4f9XXC266FTw-n3uJ0JZTt/view?usp=drive_link)|
-|10|Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share.||
+|10|Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share.|[7](https://drive.google.com/file/d/12LGuDPIvrW_-DsvIiqL5WAUUl8tKo3-M/view?usp=drive_link)|
 |11|Use Ansible to install an apt-package.|[5](https://drive.google.com/file/d/12mR_JpC0yj8r3MVWwBRRGr3Ut4DbsrfP/view?usp=sharing&t=8)|
 |12|Use Ansible to install a yum package.|[5](https://drive.google.com/file/d/12mR_JpC0yj8r3MVWwBRRGr3Ut4DbsrfP/view?usp=sharing&t=33)|
 |13|Use Ansible to add a new Linux local user can be an SSH user or one with a password.|[5](https://drive.google.com/file/d/12mR_JpC0yj8r3MVWwBRRGr3Ut4DbsrfP/view?usp=sharing&t=95)|
