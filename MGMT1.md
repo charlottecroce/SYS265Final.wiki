@@ -14,7 +14,7 @@ Server Manager GUI with access to the resources provided by the domain controlle
 
 - Group Policy 
 
-Step-by-Step Instructions
+Step-by-Step Instructions on how to set a corporate wallpaper. 
 
 1. Prepare the Wallpaper File
 
