@@ -7,3 +7,6 @@ Notes:
 
 ## GPO for corporate wallpaper:
 ![image](https://github.com/user-attachments/assets/68e49b84-a557-42f1-8b6a-76b9a7cf98e4)
+
+W1 and W2 use the wallpaper image stored in the file share
+![image](https://github.com/user-attachments/assets/e63c148d-29fb-413e-bf56-9e7a07ee7464)
