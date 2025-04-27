@@ -10,3 +10,9 @@ Notes:
 
 W1 and W2 use the wallpaper image stored in the file share
 ![image](https://github.com/user-attachments/assets/e63c148d-29fb-413e-bf56-9e7a07ee7464)
+
+
+## GPO for network user home dir
+![image](https://github.com/user-attachments/assets/3d76e16a-e33c-46e5-ab62-ffdb285816a9)
+
+![image](https://github.com/user-attachments/assets/d0859334-659b-4841-8145-0144c56a7c1a)
