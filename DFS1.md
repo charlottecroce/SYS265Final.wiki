@@ -1,6 +1,6 @@
 Operating System: Server 2019 Core
 
-IP Address: ?
+IP Address:  172.16.1.50 
 
 Notes:
 * Distributed File System that Stores Domain User Profiles & Desktop
