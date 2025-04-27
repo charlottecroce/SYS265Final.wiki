@@ -8,8 +8,8 @@ Requirements Verification Traceability Matrix
 |5|MGMT1, DC1, DC2, DFS1, DFS2 and your workstations represent your Active Directory Infrastructure.  Your domain should be your groupname.local.  Join all Windows systems to the domain and at least one of your Linux systems.||
 |6|Create an AD security group called linux-admins.  Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements).||
 |7|Install docker and a wiki/application of your choice on docker. (NOT WORDPRESS!)||
-|8|Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another.||
-|9|Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1.||
+|8|Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another.|[6](https://drive.google.com/file/d/1kus22Y5z-n4f9XXC266FTw-n3uJ0JZTt/view?usp=drive_link)|
+|9|Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1.|[6](https://drive.google.com/file/d/1kus22Y5z-n4f9XXC266FTw-n3uJ0JZTt/view?usp=drive_link)|
 |10|Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share.||
 |11|Use Ansible to install an apt-package.|[5](https://drive.google.com/file/d/12mR_JpC0yj8r3MVWwBRRGr3Ut4DbsrfP/view?usp=sharing&t=8)|
 |12|Use Ansible to install a yum package.|[5](https://drive.google.com/file/d/12mR_JpC0yj8r3MVWwBRRGr3Ut4DbsrfP/view?usp=sharing&t=33)|
