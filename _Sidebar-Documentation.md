@@ -20,8 +20,4 @@
 - [[Util]]
 </details>
 
-<details>
-<summary>[[RVTM]]</summary>
-
-- ??
-</details>
+[[RVTM]]
